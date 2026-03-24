@@ -10,6 +10,8 @@ Codexia is a **Tauri v2 app** for Codex CLI + Claude Code — combining agent wo
 
 ## Features
 
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
+
 - **Agent workflows**: Task Scheduler for recurring jobs, remote control via headless web server
 - **Workspace**: Git worktree management, project file tree, IDE-like editor, prompt notepad, local web preview
 - **Data tools**: One-click PDF / XLSX / CSV preview
